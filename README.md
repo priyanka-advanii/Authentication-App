@@ -4,11 +4,10 @@ A clean, responsive Flutter authentication UI with **Login**, **Registration** a
 
 > **Note:** This project is a UI/UX implementation. Sign-in and sign-up are simulated with short delays and there is no backend. Plug in your own API or Firebase Auth where marked in the screen files.
 
-## Screenshots
+<img width="667" height="590" alt="Screenshot from 2026-12-20 18-54-51" src="https://github.com/user-attachments/assets/55661eb2-eb93-4235-a4c7-f610ea6826e0" />
+<img width="617" height="590" alt="Screenshot from 2026-12-20 18-56-03" src="https://github.com/user-attachments/assets/fe78b782-91ca-46d3-82cc-874e05ad7350" />
+<img width="617" height="590" alt="Screenshot from 2026-12-20 18-56-10" src="https://github.com/user-attachments/assets/62d83693-1387-4f91-b4e3-306f57476c16" />
 
-| Login | Register | Register (form) |
-|:---:|:---:|:---:|
-| <img src="docs/screenshots/login.png" width="260" alt="Login screen"> | <img src="docs/screenshots/register.png" width="260" alt="Registration screen"> | <img src="docs/screenshots/register-form.png" width="260" alt="Registration form fields"> |
 
 ## Features
 
